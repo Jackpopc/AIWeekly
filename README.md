@@ -146,8 +146,8 @@
 每周五定期发布，以下渠道同步更新：
 
 1. **GitHub**：点击右上角 **Star** 并 **Watch** 本仓库 [AIWeekly](https://github.com/Jackpopc/AIWeekly)
-2. **知乎**：关注 [Jackpop](https://www.zhihu.com/people/sharetechlee/activities)
-3. **微信公众号**：关注并星标 **[平凡而诗意](https://mp.weixin.qq.com/s/hTZAGgkiMS0XPZ9OHQxFJg)**（进阶技术 · 优质资源 · 实用工具）
+2. **X (Twitter)**：关注 [@jackpopc](https://x.com/jackpopc?s=11)
+3. **小红书**：关注 [Jackpop](https://xhslink.com/o/pIVm1bO7zn)
 
 <details>
 <summary>📱 扫码关注公众号「平凡而诗意」</summary>
