@@ -52,6 +52,12 @@
   <tbody>
     <tr><td colspan="4"><strong>12月</strong></td></tr>
     <tr>
+      <td><strong>第 12 期</strong></td>
+      <td align="center">2026-12-25</td>
+      <td>Skill 安全, 沙盒选型, Claude 5.6, 本地推理</td>
+      <td align="center"><a href="./weekly/2026/2026-12-25-weekly.md">阅读本期</a></td>
+    </tr>
+    <tr>
       <td><strong>第 11 期</strong></td>
       <td align="center">2026-12-17</td>
       <td>Agent Skills, MCP, AI Coding, 本地推理</td>
